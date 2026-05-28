@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الكابتن حسن شهابي</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* الأساس */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+}
+
+body{
+background:linear-gradient(-45deg,#000,#1a0000,#330000);
+background-size:400% 400%;
+animation:gradientBG 12s ease infinite;
+color:white;
+overflow-x:hidden;
+}
+
+/* الخلفية */
+@keyframes gradientBG{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* الهيدر */
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 8%;
+}
+
+.logo{
+color:#00ff88;
+font-size:28px;
+font-weight:bold;
+}
+
+/* القسم الرئيسي */
+.hero{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:60px;
+padding:60px 8%;
+flex-wrap:wrap;
+}
+
+/* 🔥 دائرة الصورة (مهم جدًا) */
+.hero-image{
+width:320px;
+height:320px;
+border-radius:50%;
+overflow:hidden;
+border:5px solid #00ff88;
+box-shadow:0 0 40px #00ff88;
+animation:float 3s ease-in-out infinite;
+
+/* حل مشكلة الجوال */
+display:flex;
+align-items:center;
+justify-content:center;
+max-width:90vw;
+max-height:90vw;
+margin:auto;
+}
+
+/* الصورة داخل الدائرة */
+.hero-image img{
+width:100%;
+height:100%;
+object-fit:cover;
+object-position:center 20%;
+display:block;
+flex-shrink:0;
+}
+
+/* حركة */
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0);}
+}
+
+/* النص */
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h1{
+font-size:60px;
+margin:10px 0;
+}
+
+.hero-text h2{
+color:#00ff88;
+margin-bottom:10px;
+}
+
+.hero-text p{
+color:#ccc;
+line-height:2;
+}
+
+/* الخدمات */
+.services{
+padding:80px 8%;
+text-align:center;
+}
+
+.services h2{
+font-size:45px;
+margin-bottom:40px;
+}
+
+.services h2 span{
+color:#00ff88;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#111;
+padding:30px;
+border-radius:20px;
+box-shadow:0 0 20px rgba(0,255,136,0.2);
+}
+
+.card-icon{
+font-size:40px;
+margin-bottom:15px;
+}
+
+/* السيرة الذاتية */
+.cv{
+padding:60px 8%;
+text-align:center;
+}
+
+.cv-box{
+background:#111;
+padding:30px;
+border-radius:20px;
+max-width:800px;
+margin:auto;
+box-shadow:0 0 25px rgba(0,255,136,0.2);
+}
+
+.cv h2{
+color:#00ff88;
+margin-bottom:20px;
+}
+
+.cv h3{
+color:#00ff88;
+margin-top:15px;
+}
+
+/* التواصل */
+.contact{
+padding:60px;
+margin:60px 8%;
+text-align:center;
+background:#111;
+border-radius:25px;
+}
+
+.whatsapp{
+display:inline-block;
+padding:15px 30px;
+background:#00ff88;
+color:black;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
+}
+
+/* الفوتر */
+footer{
+text-align:center;
+padding:20px;
+color:#aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- الهيدر -->
+<nav>
+<div class="logo">حسن شهابي</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+
+<!-- الصورة -->
+<div class="hero-image">
+<img src="1779905505625.jpg" alt="حسن شهابي">
+</div>
+
+<!-- النص -->
+<div class="hero-text">
+<h2>الكابتن</h2>
+<h1>حسن شهابي</h1>
+<h2>مدرب كمال أجسام</h2>
+
+<p>
+أساعدك على بناء جسم قوي ومتناسق عبر برامج تدريب وغذاء احترافية
+تناسب هدفك وتحقق نتائج حقيقية.
+</p>
+</div>
+
+</section>
+
+<!-- الخدمات -->
+<section class="services">
+
+<h2>الخدمات <span>التدريبية</span></h2>
+
+<div class="cards">
+
+<div class="card">
+<div class="card-icon">🔥</div>
+<h3>تنحيف مريح</h3>
+<p>خسارة وزن بطريقة صحية بدون حرمان.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">🥗</div>
+<h3>نظام غذائي</h3>
+<p>خطة غذائية متكاملة لبناء جسم قوي.</p>
+</div>
+
+<div class="card">
+<div class="card-icon">💪</div>
+<h3>خطة ضخامة</h3>
+<p>زيادة الكتلة العضلية خلال 3 أشهر.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- السيرة الذاتية -->
+<section class="cv">
+
+<h2>السيرة الذاتية</h2>
+
+<div class="cv-box">
+
+<h3>الشهادات</h3>
+<p>
+✔ مستوى أول كمال أجسام<br>
+✔ مستوى أول قوة بدنية<br>
+✔ مستوى أول لياقة بدنية
+</p>
+
+<h3>التحكيم</h3>
+<p>
+✔ حكم درجة أولى كمال أجسام<br>
+✔ حكم درجة أولى لياقة بدنية<br>
+✔ حكم درجة ثانية قوة بدنية
+</p>
+
+<h3>الخبرة</h3>
+<p>
+✔ خبرة 10 سنوات<br>
+✔ عضو في الاتحاد الرياضي السوري<br>
+✔ خبير في الهرمونات و PTS
+</p>
+
+</div>
+
+</section>
+
+<!-- التواصل -->
+<section class="contact">
+
+<h2>تواصل معي</h2>
+
+<a class="whatsapp"
+href="https://wa.me/905348824789"
+target="_blank">
+📱 واتساب
+</a>
+
+</section>
+
+<footer>
+© جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
